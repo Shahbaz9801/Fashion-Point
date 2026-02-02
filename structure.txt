@@ -1,0 +1,63 @@
+fashion-point-react/
+├── public/
+│   ├── index.html        --------
+│   └── images/ (placeholder images)
+├── src/
+│   ├── components/
+│   │   ├── Header/
+│   │   │   ├── Header.jsx        ------
+│   │   │   └── Header.css        -----
+│   │   ├── Footer/
+│   │   │   ├── Footer.jsx        ------
+│   │   │   └── Footer.css       -----
+│   │   ├── WhatsAppButton/
+│   │   │   ├── WhatsAppButton.jsx  ----
+│   │   │   └── WhatsAppButton.css   ---
+│   │   ├── ProductCard/
+│   │   │   ├── ProductCard.jsx     -------
+│   │   │   └── ProductCard.css      ------
+│   │   ├── CategoryCard/
+│   │   │   ├── CategoryCard.jsx     ------
+│   │   │   └── CategoryCard.css      -------
+│   │   ├── BusinessCard/
+│   │   │   ├── BusinessCard.jsx   ---------
+│   │   │   └── BusinessCard.css    ---------
+│   │   ├── TrustItem/
+│   │   │   ├── TrustItem.jsx       ----
+│   │   │   └── TrustItem.css      ----
+│   │   ├── PricingCard/
+│   │   │   ├── PricingCard.jsx      ---
+│   │   │   └── PricingCard.css      ----
+│   │   ├── FAQItem/
+│   │   │   ├── FAQItem.jsx       -----
+│   │   │   └── FAQItem.css     ----
+│   │   └── Modal/
+│   │       ├── Modal.jsx         ---
+│   │       └── Modal.css         ----
+│   ├── pages/
+│   │   ├── Home/
+│   │   │   ├── Home.jsx    ---
+│   │   │   └── Home.css    ---
+│   │   ├── Products/
+│   │   │   ├── Products.jsx
+│   │   │   └── Products.css
+│   │   ├── Wholesale/
+│   │   │   ├── Wholesale.jsx
+│   │   │   └── Wholesale.css
+│   │   ├── About/
+│   │   │   ├── About.jsx
+│   │   │   └── About.css
+│   │   └── Contact/
+│   │       ├── Contact.jsx
+│   │       └── Contact.css
+│   ├── App.jsx          ---
+│   ├── App.css        -----
+│   ├── index.js      ------
+│   ├── index.css     -----
+│   ├── data/
+│   │   ├── products.js ---
+│   │   ├── categories.js    --
+│   │   └── faqData.js     --
+│   └── utils/
+│       └── constants.js  ---
+└── package.json       -----

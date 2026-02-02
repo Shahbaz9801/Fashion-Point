@@ -1,0 +1,271 @@
+/* src/components/ProductDetail/RelatedProductsManager.css */
+.related-products-manager {
+  background: white;
+  border-radius: 12px;
+  width: 100%;
+  max-width: 1000px;
+  max-height: 90vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.manager-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 30px;
+  border-bottom: 1px solid #eee;
+}
+
+.manager-header h3 {
+  margin: 0;
+  color: var(--primary-black);
+}
+
+.close-btn {
+  background: none;
+  border: none;
+  font-size: 1.5rem;
+  color: #777;
+  cursor: pointer;
+  transition: color 0.2s;
+}
+
+.close-btn:hover {
+  color: var(--primary-black);
+}
+
+.manager-controls {
+  padding: 20px 30px;
+  border-bottom: 1px solid #eee;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.search-box {
+  position: relative;
+}
+
+.search-box input {
+  width: 100%;
+  padding: 12px 40px 12px 15px;
+  border: 2px solid #e0e0e0;
+  border-radius: 8px;
+  font-size: 1rem;
+}
+
+.search-box i {
+  position: absolute;
+  right: 15px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #777;
+}
+
+.filter-controls {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.filter-controls select {
+  padding: 10px 15px;
+  border: 2px solid #e0e0e0;
+  border-radius: 6px;
+  font-size: 0.95rem;
+  min-width: 200px;
+}
+
+.selection-actions {
+  display: flex;
+  gap: 10px;
+}
+
+.btn-select-all,
+.btn-clear-all {
+  padding: 8px 15px;
+  border: none;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  transition: all 0.2s;
+}
+
+.btn-select-all {
+  background: #e9f7ef;
+  color: #27ae60;
+}
+
+.btn-clear-all {
+  background: #fdedec;
+  color: #e74c3c;
+}
+
+.btn-select-all:hover {
+  background: #d4efdf;
+}
+
+.btn-clear-all:hover {
+  background: #fadbd8;
+}
+
+.selection-info {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.9rem;
+  color: #777;
+}
+
+.products-grid {
+  flex: 1;
+  overflow-y: auto;
+  padding: 20px 30px;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 20px;
+}
+
+.product-select-card {
+  border: 2px solid #e0e0e0;
+  border-radius: 8px;
+  overflow: hidden;
+  cursor: pointer;
+  transition: all 0.2s;
+  background: white;
+}
+
+.product-select-card:hover {
+  border-color: var(--gold-light);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.product-select-card.selected {
+  border-color: var(--gold);
+  background: #fff9e6;
+}
+
+.product-select-image {
+  position: relative;
+  height: 150px;
+  overflow: hidden;
+}
+
+.product-select-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.selection-checkbox {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background: white;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.selection-checkbox i {
+  font-size: 1.2rem;
+}
+
+.selection-checkbox .fa-check-circle {
+  color: var(--gold);
+}
+
+.selection-checkbox .fa-circle {
+  color: #ddd;
+}
+
+.product-select-info {
+  padding: 15px;
+}
+
+.product-select-info h4 {
+  margin: 0 0 5px 0;
+  font-size: 1rem;
+  color: var(--primary-black);
+}
+
+.product-category {
+  font-size: 0.85rem;
+  color: #777;
+  margin: 0 0 8px 0;
+}
+
+.product-price {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: var(--gold);
+  margin: 0;
+}
+
+.manager-footer {
+  padding: 20px 30px;
+  border-top: 1px solid #eee;
+  display: flex;
+  justify-content: flex-end;
+  gap: 15px;
+}
+
+.btn-cancel,
+.btn-save {
+  padding: 12px 30px;
+  border: none;
+  border-radius: 6px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.btn-cancel {
+  background: #f5f5f5;
+  color: var(--primary-black);
+}
+
+.btn-cancel:hover {
+  background: #e9e9e9;
+}
+
+.btn-save {
+  background: var(--gold);
+  color: var(--primary-black);
+}
+
+.btn-save:hover {
+  background: var(--gold-light);
+}
+
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 2000;
+  padding: 20px;
+}
+
+.modal-content {
+  width: 100%;
+  max-width: 1000px;
+}

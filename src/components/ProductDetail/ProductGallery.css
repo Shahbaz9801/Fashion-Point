@@ -1,0 +1,189 @@
+/* src/components/ProductDetail/ProductGallery.css - UPDATED */
+.product-gallery {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.gallery-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.gallery-header h3 {
+  font-size: 1.2rem;
+  color: var(--primary-black);
+  margin: 0;
+}
+
+.color-selector {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.color-selector span {
+  font-weight: 600;
+  color: var(--primary-black);
+}
+
+.color-options {
+  display: flex;
+  gap: 8px;
+}
+
+.color-btn {
+  width: 30px;
+  height: 30px;
+  border: 2px solid transparent;
+  background: white;
+  border-radius: 50%;
+  cursor: pointer;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s;
+}
+
+.color-btn.active {
+  border-color: var(--gold);
+  transform: scale(1.1);
+}
+
+.color-btn:hover:not(.active) {
+  border-color: #ddd;
+}
+
+.color-dot {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  border: 1px solid #eee;
+}
+
+.selected-color {
+  font-weight: 600;
+  color: var(--gold);
+}
+
+.main-image-container {
+  position: relative;
+  width: 100%;
+  height: 500px;
+  overflow: hidden;
+  border-radius: 8px;
+  cursor: zoom-in;
+  background: #f8f9fa;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.main-image {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  transition: transform 0.3s ease;
+}
+
+.main-image.zoomed {
+  transform: scale(1.5);
+}
+
+.zoom-preview {
+  position: absolute;
+  top: 0;
+  right: -400px;
+  width: 400px;
+  height: 500px;
+  background-size: 200%;
+  background-repeat: no-repeat;
+  border: 2px solid var(--gold);
+  border-radius: 8px;
+  z-index: 10;
+}
+
+.no-image {
+  text-align: center;
+  color: #777;
+}
+
+.no-image i {
+  font-size: 4rem;
+  margin-bottom: 15px;
+  color: #ddd;
+}
+
+.no-image p {
+  font-size: 1.1rem;
+}
+
+.thumbnail-container {
+  display: flex;
+  gap: 10px;
+  overflow-x: auto;
+  padding: 10px 0;
+}
+
+.thumbnail {
+  width: 80px;
+  height: 80px;
+  border: 2px solid transparent;
+  border-radius: 4px;
+  overflow: hidden;
+  cursor: pointer;
+  flex-shrink: 0;
+  transition: border-color 0.2s;
+  background: #f8f9fa;
+}
+
+.thumbnail.active {
+  border-color: var(--gold);
+}
+
+.thumbnail img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.color-info {
+  background: #f8f9fa;
+  padding: 15px;
+  border-radius: 8px;
+  font-size: 0.9rem;
+  color: #555;
+}
+
+.color-info p {
+  margin: 5px 0;
+}
+
+.color-info strong {
+  color: var(--primary-black);
+}
+
+@media (max-width: 768px) {
+  .gallery-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  
+  .main-image-container {
+    height: 350px;
+  }
+  
+  .zoom-preview {
+    display: none;
+  }
+  
+  .thumbnail {
+    width: 60px;
+    height: 60px;
+  }
+}
